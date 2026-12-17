@@ -72,8 +72,6 @@ insertcols!(measures, :Bas => Bas)
 Int = 1 .- Top .- Bas
 insertcols!(measures, :Int => Int)
 
-
-
 # calculate the proportion of species that are cannibals, herbivores (feeding only on basal species), omnivores (consuming two or more species with different trophic levels), and found in loops (food chains that contain the same species twice, apart from cannibalism)
 
 # Cannibals (proportion of species interacting with itself)
@@ -111,12 +109,9 @@ end
 
 insertcols!(measures, :Loop => Loop)
 
-
-
 # calculate the average length of food chains, the standard deviation of their length, and the log number of food chains
 
 # get food chain lengths
-############################################################### TAKES TIMEEEEE ##############################################################
 @info "Measuring food chain lengths"
 
 food_chain_lengths = []
@@ -212,6 +207,5 @@ Clust = clustering_coefficient.(Ns)
 insertcols!(measures, :Clust => Clust)
 
 
-
 # export table
-CSV.write(joinpath("results", "measures.csv"), measures)
+CSV.write(joinpath("results", "ORD_measures.csv"), measures)

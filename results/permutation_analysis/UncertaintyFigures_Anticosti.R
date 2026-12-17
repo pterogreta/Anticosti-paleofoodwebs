@@ -3,10 +3,9 @@
 # uncertainty analysis                         #
 # Dec 2023                                     #
 # Code by E.M. Beasley                         #
-# In collab. with F. Banville, C. Soucy, G.    #
-# Ramirez Guerro, & C. Cameron                 #
+# In collab. with G. Ramirez, F. Banville,     #
+# T. Poisot & C. Cameron                       #
 ################################################
-##### EXPERIMENT AUGUST 2025 EDITED FROM ORIGINAL
 
 # Load packages ---------------------------
 library(tidyverse)
@@ -15,7 +14,7 @@ library(grid)
 
 # Load data -----------------------------
 # Change working directory as needed
-setwd("/Users/greta/Downloads/paleo-foodwebs-greta_data/results/permutation_analysis/")
+setwd("/permutation_analysis/")
 
 # Read in data as needed
 uncertain.data <- read.csv("uncertain.csv")

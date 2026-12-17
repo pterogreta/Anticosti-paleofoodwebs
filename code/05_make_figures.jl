@@ -7,7 +7,7 @@ Plots.scalefontsizes(1.3)
 fonts=font("Computer Modern",16)
 
 # read dataset of network measures
-measures = DataFrame(CSV.File(joinpath("results", "measures.csv")))
+measures = DataFrame(CSV.File(joinpath("results", "ORD_measures.csv")))
 
 # remove NaNs and missing values
 measures[isnan.(measures.ChLen),:ChLen] .= 0
@@ -205,7 +205,7 @@ measures_errors[isnan.(measures_errors.Can),:Can] .= Inf
 measures_errors[isnan.(measures_errors.Loop),:Loop] .= Inf
 
 # export table
-CSV.write(joinpath("results", "measures_errors.csv"), measures_errors)
+CSV.write(joinpath("results", "ORDmeasures_errors.csv"), measures_errors)
 
 # colors 
 pal = [RGB(143/255,104/255,182/245),

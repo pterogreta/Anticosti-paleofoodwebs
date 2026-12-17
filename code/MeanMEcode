@@ -8,7 +8,7 @@ library(dplyr)
 library(tidyr)
 
 #Import data
-measures_errors <- read.csv("SILmeasures_errors.csv", header = TRUE)
+measures_errors <- read.csv("ORDmeasures_errors.csv", header = TRUE)
 measures_errors
 
 #Mean model errors

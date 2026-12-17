@@ -1,0 +1,1169 @@
+﻿CONSUMER;RESOURCE;CERTAINTY
+bacterioplankton;;
+phytoplankton;;
+detritus;;
+SOM;;
+zooplankton;phytoplankton;3
+zooplankton;bacterioplankton;3
+Quasiaulacera occidua;bacterioplankton;2
+Ecclimadictyon sp.;bacterioplankton;2
+Labyrinthodictyon angulosum;bacterioplankton;2
+Quasiaulacera occidua;SOM;2
+Ecclimadictyon sp.;SOM;2
+Labyrinthodictyon angulosum;SOM;2
+Quasiaulacera occidua;phytoplankton;2
+Ecclimadictyon sp.;phytoplankton;2
+Labyrinthodictyon angulosum;phytoplankton;2
+Palaeophyllum sp.;zooplankton;2
+Aulopora sp.;zooplankton;2
+Favosites sp.;zooplankton;2
+Palaeofavosites sp.;zooplankton;2
+Acidolites sp.;zooplankton;2
+Halysites sp.;zooplankton;2
+Heliolites sp.;zooplankton;2
+Propora conferta;zooplankton;2
+Calapoecia anticostiensis;zooplankton;2
+Cyathophyllum sp.;zooplankton;2
+Palaeophyllum sp.;bacterioplankton;2
+Aulopora sp.;bacterioplankton;2
+Favosites sp.;bacterioplankton;2
+Palaeofavosites sp.;bacterioplankton;2
+Acidolites sp.;bacterioplankton;2
+Halysites sp.;bacterioplankton;2
+Heliolites sp.;bacterioplankton;2
+Propora conferta;bacterioplankton;2
+Calapoecia anticostiensis;bacterioplankton;2
+Cyathophyllum sp.;bacterioplankton;2
+Palaeophyllum sp.;SOM;2
+Aulopora sp.;SOM;2
+Favosites sp.;SOM;2
+Palaeofavosites sp.;SOM;2
+Acidolites sp.;SOM;2
+Halysites sp.;SOM;2
+Heliolites sp.;SOM;2
+Propora conferta;SOM;2
+Calapoecia anticostiensis;SOM;2
+Cyathophyllum sp.;SOM;2
+Aulopora sp.;phytoplankton;2
+Favosites sp.;phytoplankton;2
+Palaeofavosites sp.;phytoplankton;2
+Acidolites sp.;phytoplankton;2
+Halysites sp.;phytoplankton;2
+Heliolites sp.;phytoplankton;2
+Glauconome strigosa;phytoplankton;2
+Helopora sp.;phytoplankton;2
+Nematopora lineata;phytoplankton;2
+Dicranopora fragilis;phytoplankton;2
+Phaenopora sp.;phytoplankton;2
+Ptilodictya canadensis;phytoplankton;2
+Pachydictya sp.;phytoplankton;2
+Lichenalia utricula;phytoplankton;2
+Stomatopora sp.;phytoplankton;2
+Ceramopora sp.;phytoplankton;2
+Chasmatopora angulata;phytoplankton;2
+Cyphotrypa bulbosa;phytoplankton;2
+Dianulites sp.;phytoplankton;2
+Hallopora sp.;phytoplankton;2
+Aspidopora siluriana;phytoplankton;2
+Atactoporella spicata;phytoplankton;2
+Nicholsonella parvula;phytoplankton;2
+Corynotrypa sp.;phytoplankton;2
+Allonema sp.;phytoplankton;2
+Glauconome strigosa;SOM;2
+Helopora sp.;SOM;2
+Nematopora lineata;SOM;2
+Dicranopora fragilis;SOM;2
+Phaenopora sp.;SOM;2
+Ptilodictya canadensis;SOM;2
+Pachydictya sp.;SOM;2
+Lichenalia utricula;SOM;2
+Stomatopora sp.;SOM;2
+Ceramopora sp.;SOM;2
+Chasmatopora angulata;SOM;2
+Cyphotrypa bulbosa;SOM;2
+Dianulites sp.;SOM;2
+Hallopora sp.;SOM;2
+Aspidopora siluriana;SOM;2
+Atactoporella spicata;SOM;2
+Nicholsonella parvula;SOM;2
+Corynotrypa sp.;SOM;2
+Allonema sp.;SOM;2
+Cuneamya anticostiana;phytoplankton;2
+Vanuxemia sp.;phytoplankton;2
+Byssonychia anticostiana;phytoplankton;2
+Cleionychia superba;phytoplankton;2
+Pterinea sp.;phytoplankton;2
+Rhytimya sp.;phytoplankton;2
+Ctenodonta sp.;phytoplankton;2
+Cuneamya anticostiana;SOM;2
+Vanuxemia sp.;SOM;2
+Byssonychia anticostiana;SOM;2
+Cleionychia superba;SOM;2
+Pterinea sp.;SOM;2
+Rhytimya sp.;detritus;2
+Ctenodonta sp.;detritus;2
+Rectograptus abbreviatus;phytoplankton;2
+Normalograptus sp.;phytoplankton;2
+Rectograptus abbreviatus;SOM;2
+Normalograptus sp.;SOM;2
+Aechmina sp.;detritus;2
+Baltonotella sp.;detritus;2
+Dicranella sp.;detritus;2
+Jonesites sp.;detritus;2
+Cryptophyllus sp.;detritus;2
+Eurychilina sp.;detritus;2
+Anticostiella sp.;detritus;2
+Schmidtella sp.;detritus;2
+Faurella sp.;detritus;2
+Spinigerites sp.;detritus;2
+Foramenella sp.;detritus;2
+Tetradella sp.;detritus;2
+Tvaerenella sp.;detritus;2
+Eographiodactylus sp.;detritus;2
+Steusloffina cuneata;detritus;2
+Elliptocyprites sp.;detritus;2
+Krausella sp.;detritus;2
+Longiscula sp.;detritus;2
+Aviacypris sp.;detritus;2
+Macrocyproides sp.;detritus;2
+Microcheilinella sp.;detritus;2
+Rectella sp.;detritus;2
+Medianella sp.;detritus;2
+Leperditella sp.;detritus;2
+Eokloedenella sp.;detritus;2
+Leperditella sp.;phytoplankton;2
+Eokloedenella sp.;phytoplankton;2
+Dicranella sp.;bacterioplankton;2
+Spinigerites sp.;bacterioplankton;2
+Aviacypris sp.;bacterioplankton;2
+Macrocyproides sp.;bacterioplankton;2
+Microcheilinella sp.;bacterioplankton;2
+Rectella sp.;bacterioplankton;2
+Medianella sp.;bacterioplankton;2
+Leperditella sp.;bacterioplankton;2
+Eokloedenella sp.;bacterioplankton;2
+Furcitella nodosa;phytoplankton;2
+Mjoesina ceres;phytoplankton;2
+Coolinia sp.;phytoplankton;2
+Archeochonetes sp.;phytoplankton;2
+Strophomena sp.;phytoplankton;2
+Megamyonia nitens;phytoplankton;2
+Eostrophonella semiovalis;phytoplankton;2
+Hindella sp.;phytoplankton;2
+Eospirigerina sp.;phytoplankton;2
+Becscia sp.;phytoplankton;2
+Dalmanella sp.;phytoplankton;2
+Leptaena sp.;phytoplankton;2
+Onniella tricapitata;phytoplankton;2
+Hirnantia sagittifera;phytoplankton;2
+Oanduporella ruida;phytoplankton;2
+Barbarorthis laurentina;phytoplankton;2
+Hesperorthis sp.;phytoplankton;2
+Ptychopleurella lamellosa;phytoplankton;2
+Hebertella maria;phytoplankton;2
+Plaesiomys sp.;phytoplankton;2
+Retrorsirostra carleyi;phytoplankton;2
+Gnamptorhynchos globatum;phytoplankton;2
+Siljanostrophia camerata;phytoplankton;2
+Vinlandostrophia regularis;phytoplankton;2
+Mendacella sp.;phytoplankton;2
+Parastrophinella sp.;phytoplankton;2
+Gnamptorhynchos sp.;phytoplankton;2
+Orthorhynchyllion prinstanum;phytoplankton;2
+Hypsiptycha anticostiensis;phytoplankton;2
+Rhynchotrema sp.;phytoplankton;2
+Rostricellula transversa;phytoplankton;2
+Furcitella nodosa;SOM;2
+Mjoesina ceres;SOM;2
+Coolinia sp.;SOM;2
+Archeochonetes sp.;SOM;2
+Strophomena sp.;SOM;2
+Megamyonia nitens;SOM;2
+Eostrophonella semiovalis;SOM;2
+Hindella sp.;SOM;2
+Eospirigerina sp.;SOM;2
+Becscia sp.;SOM;2
+Dalmanella sp.;SOM;2
+Leptaena sp.;SOM;2
+Onniella tricapitata;SOM;2
+Hirnantia sagittifera;SOM;2
+Oanduporella ruida;SOM;2
+Barbarorthis laurentina;SOM;2
+Hesperorthis sp.;SOM;2
+Ptychopleurella lamellosa;SOM;2
+Hebertella maria;SOM;2
+Plaesiomys sp.;SOM;2
+Retrorsirostra carleyi;SOM;2
+Gnamptorhynchos globatum;SOM;2
+Siljanostrophia camerata;SOM;2
+Vinlandostrophia regularis;SOM;2
+Mendacella sp.;SOM;2
+Parastrophinella sp.;SOM;2
+Gnamptorhynchos sp.;SOM;2
+Orthorhynchyllion prinstanum;SOM;2
+Hypsiptycha anticostiensis;SOM;2
+Rhynchotrema sp.;SOM;2
+Rostricellula transversa;SOM;2
+Dimerocrinites elegans;phytoplankton;2
+Ursucrinus stellatus;phytoplankton;2
+Astakocrinus teren;phytoplankton;2
+Xenocrinus rubus;phytoplankton;2
+Calceocrinus gamachicus;phytoplankton;2
+Charactocrinus billingsi;phytoplankton;2
+Euspirocrinus gagnoni;phytoplankton;2
+Dendrocrinus sp.;phytoplankton;2
+Anisocrinus prinstaensis;phytoplankton;2
+Protaxocrinus sp.;phytoplankton;2
+Dimerocrinites elegans;SOM;2
+Ursucrinus stellatus;SOM;2
+Astakocrinus teren;SOM;2
+Xenocrinus rubus;SOM;2
+Calceocrinus gamachicus;SOM;2
+Charactocrinus billingsi;SOM;2
+Euspirocrinus gagnoni;SOM;2
+Dendrocrinus sp.;SOM;2
+Anisocrinus prinstaensis;SOM;2
+Protaxocrinus sp.;SOM;2
+Bucania ellisensis;detritus;2
+Phragmolites sp.;detritus;2
+Salpingostoma sp.;detritus;2
+Tetranota obsoleta;detritus;2
+Sinuites bilobatus;detritus;2
+Alaskadiscus giganteus;detritus;2
+Holopea sp.;phytoplankton;2
+Holopea sp.;SOM;2
+Lytospira nitida;detritus;2
+Cyclonema sp.;detritus;2
+Hormotoma sp.;detritus;2
+Loxonema rugosum;detritus;2
+Cyrtospira notata;Aechmina sp.;2
+Cyrtospira notata;Baltonotella sp.;2
+Cyrtospira notata;Dicranella sp.;2
+Cyrtospira notata;Jonesites sp.;2
+Cyrtospira notata;Cryptophyllus sp.;2
+Cyrtospira notata;Eurychilina sp.;2
+Cyrtospira notata;Anticostiella sp.;2
+Cyrtospira notata;Schmidtella sp.;2
+Cyrtospira notata;Faurella sp.;2
+Cyrtospira notata;Spinigerites sp.;2
+Cyrtospira notata;Foramenella sp.;2
+Cyrtospira notata;Tetradella sp.;2
+Cyrtospira notata;Tvaerenella sp.;2
+Cyrtospira notata;Eographiodactylus sp.;2
+Cyrtospira notata;Steusloffina cuneata;2
+Cyrtospira notata;Elliptocyprites sp.;2
+Cyrtospira notata;Krausella sp.;2
+Cyrtospira notata;Longiscula sp.;2
+Cyrtospira notata;Aviacypris sp.;2
+Cyrtospira notata;Macrocyproides sp.;2
+Cyrtospira notata;Microcheilinella sp.;2
+Cyrtospira notata;Rectella sp.;2
+Cyrtospira notata;Medianella sp.;2
+Cyrtospira notata;Leperditella sp.;2
+Cyrtospira notata;Eokloedenella sp.;2
+Subulites sp.;Aechmina sp.;2
+Subulites sp.;Baltonotella sp.;2
+Subulites sp.;Dicranella sp.;2
+Subulites sp.;Jonesites sp.;2
+Subulites sp.;Cryptophyllus sp.;2
+Subulites sp.;Eurychilina sp.;2
+Subulites sp.;Anticostiella sp.;2
+Subulites sp.;Schmidtella sp.;2
+Subulites sp.;Faurella sp.;2
+Subulites sp.;Spinigerites sp.;2
+Subulites sp.;Foramenella sp.;2
+Subulites sp.;Tetradella sp.;2
+Subulites sp.;Tvaerenella sp.;2
+Subulites sp.;Eographiodactylus sp.;2
+Subulites sp.;Steusloffina cuneata;2
+Subulites sp.;Elliptocyprites sp.;2
+Subulites sp.;Krausella sp.;2
+Subulites sp.;Longiscula sp.;2
+Subulites sp.;Aviacypris sp.;2
+Subulites sp.;Macrocyproides sp.;2
+Subulites sp.;Microcheilinella sp.;2
+Subulites sp.;Rectella sp.;2
+Subulites sp.;Medianella sp.;2
+Subulites sp.;Leperditella sp.;2
+Subulites sp.;Eokloedenella sp.;2
+Brachytomaria papillosa;Aechmina sp.;2
+Brachytomaria papillosa;Baltonotella sp.;2
+Brachytomaria papillosa;Dicranella sp.;2
+Brachytomaria papillosa;Jonesites sp.;2
+Brachytomaria papillosa;Cryptophyllus sp.;2
+Brachytomaria papillosa;Eurychilina sp.;2
+Brachytomaria papillosa;Anticostiella sp.;2
+Brachytomaria papillosa;Schmidtella sp.;2
+Brachytomaria papillosa;Faurella sp.;2
+Brachytomaria papillosa;Spinigerites sp.;2
+Brachytomaria papillosa;Foramenella sp.;2
+Brachytomaria papillosa;Tetradella sp.;2
+Brachytomaria papillosa;Tvaerenella sp.;2
+Brachytomaria papillosa;Eographiodactylus sp.;2
+Brachytomaria papillosa;Steusloffina cuneata;2
+Brachytomaria papillosa;Elliptocyprites sp.;2
+Brachytomaria papillosa;Krausella sp.;2
+Brachytomaria papillosa;Longiscula sp.;2
+Brachytomaria papillosa;Aviacypris sp.;2
+Brachytomaria papillosa;Macrocyproides sp.;2
+Brachytomaria papillosa;Microcheilinella sp.;2
+Brachytomaria papillosa;Rectella sp.;2
+Brachytomaria papillosa;Medianella sp.;2
+Brachytomaria papillosa;Leperditella sp.;2
+Brachytomaria papillosa;Eokloedenella sp.;2
+Cyrtospira notata;Glauconome strigosa;2
+Cyrtospira notata;Helopora sp.;2
+Cyrtospira notata;Nematopora lineata;2
+Cyrtospira notata;Dicranopora fragilis;2
+Cyrtospira notata;Phaenopora sp.;2
+Cyrtospira notata;Ptilodictya canadensis;2
+Cyrtospira notata;Pachydictya sp.;2
+Cyrtospira notata;Lichenalia utricula;2
+Cyrtospira notata;Stomatopora sp.;2
+Cyrtospira notata;Ceramopora sp.;2
+Cyrtospira notata;Chasmatopora angulata;2
+Cyrtospira notata;Cyphotrypa bulbosa;2
+Cyrtospira notata;Dianulites sp.;2
+Cyrtospira notata;Hallopora sp.;2
+Cyrtospira notata;Aspidopora siluriana;2
+Cyrtospira notata;Atactoporella spicata;2
+Cyrtospira notata;Nicholsonella parvula;2
+Cyrtospira notata;Corynotrypa sp.;2
+Cyrtospira notata;Allonema sp.;2
+Subulites sp.;Glauconome strigosa;2
+Subulites sp.;Helopora sp.;2
+Subulites sp.;Nematopora lineata;2
+Subulites sp.;Dicranopora fragilis;2
+Subulites sp.;Phaenopora sp.;2
+Subulites sp.;Ptilodictya canadensis;2
+Subulites sp.;Pachydictya sp.;2
+Subulites sp.;Lichenalia utricula;2
+Subulites sp.;Stomatopora sp.;2
+Subulites sp.;Ceramopora sp.;2
+Subulites sp.;Chasmatopora angulata;2
+Subulites sp.;Cyphotrypa bulbosa;2
+Subulites sp.;Dianulites sp.;2
+Subulites sp.;Hallopora sp.;2
+Subulites sp.;Aspidopora siluriana;2
+Subulites sp.;Atactoporella spicata;2
+Subulites sp.;Nicholsonella parvula;2
+Subulites sp.;Corynotrypa sp.;2
+Subulites sp.;Allonema sp.;2
+Subulites sp.;Rectograptus abbreviatus;1
+Subulites sp.;Normalograptus sp.;1
+Subulites sp.;Quasiaulacera occidua;1
+Subulites sp.;Ecclimadictyon sp.;1
+Atraktoprion sp.;detritus;1
+Atraktoprion sp.;zooplankton;1
+Hadoprion cervicornis;zooplankton;1
+Kalloprion sp.;zooplankton;1
+Kalloprion sp.;detritus;1
+Mochtyella sp.;zooplankton;1
+Pistoprion transitans;zooplankton;1
+Pistoprion transitans;detritus;1
+Vistulella kozlowskii;zooplankton;1
+Kettnerites sp.;zooplankton;1
+Kettnerites sp.;detritus;1
+Oenonites sp.;zooplankton;1
+Pteropelta gladiata;zooplankton;1
+Ramphoprion ineptus;detritus;1
+Ramphoprion ineptus;zooplankton;1
+Tetraprion pozaryskae;detritus;1
+Tetraprion pozaryskae;zooplankton;1
+Xanioprion sp.;detritus;1
+Xanioprion sp.;zooplankton;1
+Lunoprionella sp.;detritus;2
+Lunoprionella sp.;zooplankton;1
+Hadoprion cervicornis;Aechmina sp.;1
+Hadoprion cervicornis;Baltonotella sp.;1
+Hadoprion cervicornis;Dicranella sp.;1
+Hadoprion cervicornis;Jonesites sp.;1
+Hadoprion cervicornis;Cryptophyllus sp.;1
+Hadoprion cervicornis;Eurychilina sp.;1
+Hadoprion cervicornis;Anticostiella sp.;1
+Hadoprion cervicornis;Schmidtella sp.;1
+Hadoprion cervicornis;Faurella sp.;1
+Hadoprion cervicornis;Spinigerites sp.;1
+Hadoprion cervicornis;Foramenella sp.;1
+Hadoprion cervicornis;Tetradella sp.;1
+Hadoprion cervicornis;Tvaerenella sp.;1
+Hadoprion cervicornis;Eographiodactylus sp.;1
+Hadoprion cervicornis;Steusloffina cuneata;1
+Hadoprion cervicornis;Elliptocyprites sp.;1
+Hadoprion cervicornis;Krausella sp.;1
+Hadoprion cervicornis;Longiscula sp.;1
+Hadoprion cervicornis;Aviacypris sp.;1
+Hadoprion cervicornis;Macrocyproides sp.;1
+Hadoprion cervicornis;Microcheilinella sp.;1
+Hadoprion cervicornis;Rectella sp.;1
+Hadoprion cervicornis;Medianella sp.;1
+Hadoprion cervicornis;Leperditella sp.;1
+Hadoprion cervicornis;Eokloedenella sp.;1
+Mochtyella sp.;Aechmina sp.;1
+Mochtyella sp.;Baltonotella sp.;1
+Mochtyella sp.;Dicranella sp.;1
+Mochtyella sp.;Jonesites sp.;1
+Mochtyella sp.;Cryptophyllus sp.;1
+Mochtyella sp.;Eurychilina sp.;1
+Mochtyella sp.;Anticostiella sp.;1
+Mochtyella sp.;Schmidtella sp.;1
+Mochtyella sp.;Faurella sp.;1
+Mochtyella sp.;Spinigerites sp.;1
+Mochtyella sp.;Foramenella sp.;1
+Mochtyella sp.;Tetradella sp.;1
+Mochtyella sp.;Tvaerenella sp.;1
+Mochtyella sp.;Eographiodactylus sp.;1
+Mochtyella sp.;Steusloffina cuneata;1
+Mochtyella sp.;Elliptocyprites sp.;1
+Mochtyella sp.;Krausella sp.;1
+Mochtyella sp.;Longiscula sp.;1
+Mochtyella sp.;Aviacypris sp.;1
+Mochtyella sp.;Macrocyproides sp.;1
+Mochtyella sp.;Microcheilinella sp.;1
+Mochtyella sp.;Rectella sp.;1
+Mochtyella sp.;Medianella sp.;1
+Mochtyella sp.;Leperditella sp.;1
+Mochtyella sp.;Eokloedenella sp.;1
+Oenonites sp.;Glauconome strigosa;1
+Oenonites sp.;Helopora sp.;1
+Oenonites sp.;Nematopora lineata;1
+Oenonites sp.;Dicranopora fragilis;1
+Oenonites sp.;Phaenopora sp.;1
+Oenonites sp.;Ptilodictya canadensis;1
+Oenonites sp.;Pachydictya sp.;1
+Oenonites sp.;Lichenalia utricula;1
+Oenonites sp.;Stomatopora sp.;1
+Oenonites sp.;Ceramopora sp.;1
+Oenonites sp.;Chasmatopora angulata;1
+Oenonites sp.;Cyphotrypa bulbosa;1
+Oenonites sp.;Dianulites sp.;1
+Oenonites sp.;Hallopora sp.;1
+Oenonites sp.;Aspidopora siluriana;1
+Oenonites sp.;Atactoporella spicata;1
+Oenonites sp.;Nicholsonella parvula;1
+Oenonites sp.;Corynotrypa sp.;1
+Oenonites sp.;Allonema sp.;1
+Pteropelta gladiata;Glauconome strigosa;1
+Pteropelta gladiata;Helopora sp.;1
+Pteropelta gladiata;Nematopora lineata;1
+Pteropelta gladiata;Dicranopora fragilis;1
+Pteropelta gladiata;Phaenopora sp.;1
+Pteropelta gladiata;Ptilodictya canadensis;1
+Pteropelta gladiata;Pachydictya sp.;1
+Pteropelta gladiata;Lichenalia utricula;1
+Pteropelta gladiata;Stomatopora sp.;1
+Pteropelta gladiata;Ceramopora sp.;1
+Pteropelta gladiata;Chasmatopora angulata;1
+Pteropelta gladiata;Cyphotrypa bulbosa;1
+Pteropelta gladiata;Dianulites sp.;1
+Pteropelta gladiata;Hallopora sp.;1
+Pteropelta gladiata;Aspidopora siluriana;1
+Pteropelta gladiata;Atactoporella spicata;1
+Pteropelta gladiata;Nicholsonella parvula;1
+Pteropelta gladiata;Corynotrypa sp.;1
+Pteropelta gladiata;Allonema sp.;1
+Aphelognathus grandis;zooplankton;1
+Drepanoistodus suberectus;zooplankton;1
+Gamachignathus ensifer;zooplankton;1
+Amorphognathus sp.;zooplankton;1
+Walliserodus curvatus;zooplankton;1
+Panderodus sp.;zooplankton;1
+Oulodus sp.;zooplankton;1
+Belodina sp.;zooplankton;1
+Ozarkodina sp.;zooplankton;1
+Decoriconus sp.;zooplankton;1
+Phragmodus sp.;zooplankton;1
+Pseudooneotodus beckmanni;zooplankton;1
+Panderodus sp.;Aechmina sp.;1
+Panderodus sp.;Baltonotella sp.;1
+Panderodus sp.;Dicranella sp.;1
+Panderodus sp.;Jonesites sp.;1
+Panderodus sp.;Cryptophyllus sp.;1
+Panderodus sp.;Eurychilina sp.;1
+Panderodus sp.;Anticostiella sp.;1
+Panderodus sp.;Schmidtella sp.;1
+Panderodus sp.;Faurella sp.;1
+Panderodus sp.;Spinigerites sp.;1
+Panderodus sp.;Foramenella sp.;1
+Panderodus sp.;Tetradella sp.;1
+Panderodus sp.;Tvaerenella sp.;1
+Panderodus sp.;Eographiodactylus sp.;1
+Panderodus sp.;Steusloffina cuneata;1
+Panderodus sp.;Elliptocyprites sp.;1
+Panderodus sp.;Krausella sp.;1
+Panderodus sp.;Longiscula sp.;1
+Panderodus sp.;Aviacypris sp.;1
+Panderodus sp.;Macrocyproides sp.;1
+Panderodus sp.;Microcheilinella sp.;1
+Panderodus sp.;Rectella sp.;1
+Panderodus sp.;Medianella sp.;1
+Panderodus sp.;Leperditella sp.;1
+Panderodus sp.;Eokloedenella sp.;1
+Ozarkodina sp.;Aechmina sp.;1
+Ozarkodina sp.;Baltonotella sp.;1
+Ozarkodina sp.;Dicranella sp.;1
+Ozarkodina sp.;Jonesites sp.;1
+Ozarkodina sp.;Cryptophyllus sp.;1
+Ozarkodina sp.;Eurychilina sp.;1
+Ozarkodina sp.;Anticostiella sp.;1
+Ozarkodina sp.;Schmidtella sp.;1
+Ozarkodina sp.;Faurella sp.;1
+Ozarkodina sp.;Spinigerites sp.;1
+Ozarkodina sp.;Foramenella sp.;1
+Ozarkodina sp.;Tetradella sp.;1
+Ozarkodina sp.;Tvaerenella sp.;1
+Ozarkodina sp.;Eographiodactylus sp.;1
+Ozarkodina sp.;Steusloffina cuneata;1
+Ozarkodina sp.;Elliptocyprites sp.;1
+Ozarkodina sp.;Krausella sp.;1
+Ozarkodina sp.;Longiscula sp.;1
+Ozarkodina sp.;Aviacypris sp.;1
+Ozarkodina sp.;Macrocyproides sp.;1
+Ozarkodina sp.;Microcheilinella sp.;1
+Ozarkodina sp.;Rectella sp.;1
+Ozarkodina sp.;Medianella sp.;1
+Ozarkodina sp.;Leperditella sp.;1
+Ozarkodina sp.;Eokloedenella sp.;1
+Panderodus sp.;Kettnerites sp.;1
+Panderodus sp.;Oenonites sp.;1
+Panderodus sp.;Xanioprion sp.;1
+Panderodus sp.;Lunoprionella sp.;1
+Aphelognathus grandis;Kettnerites sp.;1
+Aphelognathus grandis;Oenonites sp.;1
+Aphelognathus grandis;Xanioprion sp.;1
+Aphelognathus grandis;Lunoprionella sp.;1
+Gamachignathus ensifer;Kettnerites sp.;1
+Gamachignathus ensifer;Oenonites sp.;1
+Gamachignathus ensifer;Xanioprion sp.;1
+Gamachignathus ensifer;Lunoprionella sp.;1
+Amorphognathus sp.;Kettnerites sp.;1
+Amorphognathus sp.;Oenonites sp.;1
+Amorphognathus sp.;Xanioprion sp.;1
+Amorphognathus sp.;Lunoprionella sp.;1
+Ozarkodina sp.;Kettnerites sp.;1
+Ozarkodina sp.;Oenonites sp.;1
+Ozarkodina sp.;Xanioprion sp.;1
+Ozarkodina sp.;Lunoprionella sp.;1
+Cornulites sp.;phytoplankton;1
+Cornulites sp.;detritus;1
+Isotelus sp.;detritus;2
+Isotelus sp.;Aphelognathus grandis;2
+Isotelus sp.;Drepanoistodus suberectus;2
+Isotelus sp.;Gamachignathus ensifer;2
+Isotelus sp.;Amorphognathus sp.;2
+Isotelus sp.;Walliserodus curvatus;2
+Isotelus sp.;Panderodus sp.;2
+Isotelus sp.;Oulodus sp.;2
+Isotelus sp.;Belodina sp.;2
+Isotelus sp.;Ozarkodina sp.;2
+Isotelus sp.;Decoriconus sp.;2
+Isotelus sp.;Phragmodus sp.;2
+Isotelus sp.;Pseudooneotodus beckmanni;2
+Isotelus sp.;Atraktoprion sp.;2
+Isotelus sp.;Hadoprion cervicornis;2
+Isotelus sp.;Kalloprion sp.;2
+Isotelus sp.;Mochtyella sp.;2
+Isotelus sp.;Pistoprion transitans;2
+Isotelus sp.;Vistulella kozlowskii;2
+Isotelus sp.;Kettnerites sp.;2
+Isotelus sp.;Oenonites sp.;2
+Isotelus sp.;Pteropelta gladiata;2
+Isotelus sp.;Ramphoprion ineptus;2
+Isotelus sp.;Tetraprion pozaryskae;2
+Isotelus sp.;Aechmina sp.;2
+Isotelus sp.;Baltonotella sp.;2
+Isotelus sp.;Dicranella sp.;2
+Isotelus sp.;Jonesites sp.;2
+Isotelus sp.;Cryptophyllus sp.;2
+Isotelus sp.;Eurychilina sp.;2
+Isotelus sp.;Anticostiella sp.;2
+Isotelus sp.;Schmidtella sp.;2
+Isotelus sp.;Faurella sp.;2
+Isotelus sp.;Spinigerites sp.;2
+Isotelus sp.;Foramenella sp.;2
+Isotelus sp.;Tetradella sp.;2
+Isotelus sp.;Tvaerenella sp.;2
+Isotelus sp.;Eographiodactylus sp.;2
+Isotelus sp.;Steusloffina cuneata;2
+Isotelus sp.;Elliptocyprites sp.;2
+Isotelus sp.;Krausella sp.;2
+Isotelus sp.;Longiscula sp.;2
+Isotelus sp.;Aviacypris sp.;2
+Isotelus sp.;Macrocyproides sp.;2
+Isotelus sp.;Microcheilinella sp.;2
+Isotelus sp.;Rectella sp.;2
+Isotelus sp.;Medianella sp.;2
+Isotelus sp.;Leperditella sp.;2
+Isotelus sp.;Eokloedenella sp.;2
+Toxochasmops anticostiensis;Aechmina sp.;2
+Toxochasmops anticostiensis;Baltonotella sp.;2
+Toxochasmops anticostiensis;Dicranella sp.;2
+Toxochasmops anticostiensis;Jonesites sp.;2
+Toxochasmops anticostiensis;Cryptophyllus sp.;2
+Toxochasmops anticostiensis;Eurychilina sp.;2
+Toxochasmops anticostiensis;Anticostiella sp.;2
+Toxochasmops anticostiensis;Schmidtella sp.;2
+Toxochasmops anticostiensis;Faurella sp.;2
+Toxochasmops anticostiensis;Spinigerites sp.;2
+Toxochasmops anticostiensis;Foramenella sp.;2
+Toxochasmops anticostiensis;Tetradella sp.;2
+Toxochasmops anticostiensis;Tvaerenella sp.;2
+Toxochasmops anticostiensis;Eographiodactylus sp.;2
+Toxochasmops anticostiensis;Steusloffina cuneata;2
+Toxochasmops anticostiensis;Elliptocyprites sp.;2
+Toxochasmops anticostiensis;Krausella sp.;2
+Toxochasmops anticostiensis;Longiscula sp.;2
+Toxochasmops anticostiensis;Aviacypris sp.;2
+Toxochasmops anticostiensis;Macrocyproides sp.;2
+Toxochasmops anticostiensis;Microcheilinella sp.;2
+Toxochasmops anticostiensis;Rectella sp.;2
+Toxochasmops anticostiensis;Medianella sp.;2
+Toxochasmops anticostiensis;Leperditella sp.;2
+Toxochasmops anticostiensis;Eokloedenella sp.;2
+Toxochasmops anticostiensis;Aphelognathus grandis;2
+Toxochasmops anticostiensis;Drepanoistodus suberectus;2
+Toxochasmops anticostiensis;Gamachignathus ensifer;2
+Toxochasmops anticostiensis;Amorphognathus sp.;2
+Toxochasmops anticostiensis;Walliserodus curvatus;2
+Toxochasmops anticostiensis;Panderodus sp.;2
+Toxochasmops anticostiensis;Oulodus sp.;2
+Toxochasmops anticostiensis;Belodina sp.;2
+Toxochasmops anticostiensis;Ozarkodina sp.;2
+Toxochasmops anticostiensis;Decoriconus sp.;2
+Toxochasmops anticostiensis;Phragmodus sp.;2
+Toxochasmops anticostiensis;Pseudooneotodus beckmanni;2
+Calymene sp.;detritus;2
+Calymene sp.;Aphelognathus grandis;1
+Calymene sp.;Drepanoistodus suberectus;1
+Calymene sp.;Gamachignathus ensifer;1
+Calymene sp.;Amorphognathus sp.;1
+Calymene sp.;Walliserodus curvatus;1
+Calymene sp.;Panderodus sp.;1
+Calymene sp.;Oulodus sp.;1
+Calymene sp.;Belodina sp.;1
+Calymene sp.;Ozarkodina sp.;1
+Calymene sp.;Decoriconus sp.;1
+Calymene sp.;Phragmodus sp.;1
+Calymene sp.;Pseudooneotodus beckmanni;1
+Ceraurinus icarus;Aechmina sp.;2
+Ceraurinus icarus;Baltonotella sp.;2
+Ceraurinus icarus;Dicranella sp.;2
+Ceraurinus icarus;Jonesites sp.;2
+Ceraurinus icarus;Cryptophyllus sp.;2
+Ceraurinus icarus;Eurychilina sp.;2
+Ceraurinus icarus;Anticostiella sp.;2
+Ceraurinus icarus;Schmidtella sp.;2
+Ceraurinus icarus;Faurella sp.;2
+Ceraurinus icarus;Spinigerites sp.;2
+Ceraurinus icarus;Foramenella sp.;2
+Ceraurinus icarus;Tetradella sp.;2
+Ceraurinus icarus;Tvaerenella sp.;2
+Ceraurinus icarus;Eographiodactylus sp.;2
+Ceraurinus icarus;Steusloffina cuneata;2
+Ceraurinus icarus;Elliptocyprites sp.;2
+Ceraurinus icarus;Krausella sp.;2
+Ceraurinus icarus;Longiscula sp.;2
+Ceraurinus icarus;Aviacypris sp.;2
+Ceraurinus icarus;Macrocyproides sp.;2
+Ceraurinus icarus;Microcheilinella sp.;2
+Ceraurinus icarus;Rectella sp.;2
+Ceraurinus icarus;Medianella sp.;2
+Ceraurinus icarus;Leperditella sp.;2
+Ceraurinus icarus;Eokloedenella sp.;2
+Ceraurinus icarus;Atraktoprion sp.;2
+Ceraurinus icarus;Hadoprion cervicornis;2
+Ceraurinus icarus;Kalloprion sp.;2
+Ceraurinus icarus;Mochtyella sp.;2
+Ceraurinus icarus;Pistoprion transitans;2
+Ceraurinus icarus;Vistulella kozlowskii;2
+Ceraurinus icarus;Kettnerites sp.;2
+Ceraurinus icarus;Oenonites sp.;2
+Ceraurinus icarus;Pteropelta gladiata;2
+Ceraurinus icarus;Ramphoprion ineptus;2
+Ceraurinus icarus;Tetraprion pozaryskae;2
+Ceraurinus icarus;Xanioprion sp.;2
+Ceraurinus icarus;Lunoprionella sp.;2
+Platycoryphe sp.;detritus;2
+Actinoceras lesperancei;Aechmina sp.;2
+Actinoceras lesperancei;Baltonotella sp.;2
+Actinoceras lesperancei;Dicranella sp.;2
+Actinoceras lesperancei;Jonesites sp.;2
+Actinoceras lesperancei;Cryptophyllus sp.;2
+Actinoceras lesperancei;Eurychilina sp.;2
+Actinoceras lesperancei;Anticostiella sp.;2
+Actinoceras lesperancei;Schmidtella sp.;2
+Actinoceras lesperancei;Faurella sp.;2
+Actinoceras lesperancei;Spinigerites sp.;2
+Actinoceras lesperancei;Foramenella sp.;2
+Actinoceras lesperancei;Tetradella sp.;2
+Actinoceras lesperancei;Tvaerenella sp.;2
+Actinoceras lesperancei;Eographiodactylus sp.;2
+Actinoceras lesperancei;Steusloffina cuneata;2
+Actinoceras lesperancei;Elliptocyprites sp.;2
+Actinoceras lesperancei;Krausella sp.;2
+Actinoceras lesperancei;Longiscula sp.;2
+Actinoceras lesperancei;Aviacypris sp.;2
+Actinoceras lesperancei;Macrocyproides sp.;2
+Actinoceras lesperancei;Microcheilinella sp.;2
+Actinoceras lesperancei;Rectella sp.;2
+Actinoceras lesperancei;Medianella sp.;2
+Actinoceras lesperancei;Leperditella sp.;2
+Actinoceras lesperancei;Eokloedenella sp.;2
+Billingsites elongatus;Aechmina sp.;2
+Billingsites elongatus;Baltonotella sp.;2
+Billingsites elongatus;Dicranella sp.;2
+Billingsites elongatus;Jonesites sp.;2
+Billingsites elongatus;Cryptophyllus sp.;2
+Billingsites elongatus;Eurychilina sp.;2
+Billingsites elongatus;Anticostiella sp.;2
+Billingsites elongatus;Schmidtella sp.;2
+Billingsites elongatus;Faurella sp.;2
+Billingsites elongatus;Spinigerites sp.;2
+Billingsites elongatus;Foramenella sp.;2
+Billingsites elongatus;Tetradella sp.;2
+Billingsites elongatus;Tvaerenella sp.;2
+Billingsites elongatus;Eographiodactylus sp.;2
+Billingsites elongatus;Steusloffina cuneata;2
+Billingsites elongatus;Elliptocyprites sp.;2
+Billingsites elongatus;Krausella sp.;2
+Billingsites elongatus;Longiscula sp.;2
+Billingsites elongatus;Aviacypris sp.;2
+Billingsites elongatus;Macrocyproides sp.;2
+Billingsites elongatus;Microcheilinella sp.;2
+Billingsites elongatus;Rectella sp.;2
+Billingsites elongatus;Medianella sp.;2
+Billingsites elongatus;Leperditella sp.;2
+Billingsites elongatus;Eokloedenella sp.;2
+Apsidoceras magnificum;Aechmina sp.;2
+Apsidoceras magnificum;Baltonotella sp.;2
+Apsidoceras magnificum;Dicranella sp.;2
+Apsidoceras magnificum;Jonesites sp.;2
+Apsidoceras magnificum;Cryptophyllus sp.;2
+Apsidoceras magnificum;Eurychilina sp.;2
+Apsidoceras magnificum;Anticostiella sp.;2
+Apsidoceras magnificum;Schmidtella sp.;2
+Apsidoceras magnificum;Faurella sp.;2
+Apsidoceras magnificum;Spinigerites sp.;2
+Apsidoceras magnificum;Foramenella sp.;2
+Apsidoceras magnificum;Tetradella sp.;2
+Apsidoceras magnificum;Tvaerenella sp.;2
+Apsidoceras magnificum;Eographiodactylus sp.;2
+Apsidoceras magnificum;Steusloffina cuneata;2
+Apsidoceras magnificum;Elliptocyprites sp.;2
+Apsidoceras magnificum;Krausella sp.;2
+Apsidoceras magnificum;Longiscula sp.;2
+Apsidoceras magnificum;Aviacypris sp.;2
+Apsidoceras magnificum;Macrocyproides sp.;2
+Apsidoceras magnificum;Microcheilinella sp.;2
+Apsidoceras magnificum;Rectella sp.;2
+Apsidoceras magnificum;Medianella sp.;2
+Apsidoceras magnificum;Leperditella sp.;2
+Apsidoceras magnificum;Eokloedenella sp.;2
+Discosorus sp.;Aechmina sp.;2
+Discosorus sp.;Baltonotella sp.;2
+Discosorus sp.;Dicranella sp.;2
+Discosorus sp.;Jonesites sp.;2
+Discosorus sp.;Cryptophyllus sp.;2
+Discosorus sp.;Eurychilina sp.;2
+Discosorus sp.;Anticostiella sp.;2
+Discosorus sp.;Schmidtella sp.;2
+Discosorus sp.;Faurella sp.;2
+Discosorus sp.;Spinigerites sp.;2
+Discosorus sp.;Foramenella sp.;2
+Discosorus sp.;Tetradella sp.;2
+Discosorus sp.;Tvaerenella sp.;2
+Discosorus sp.;Eographiodactylus sp.;2
+Discosorus sp.;Steusloffina cuneata;2
+Discosorus sp.;Elliptocyprites sp.;2
+Discosorus sp.;Krausella sp.;2
+Discosorus sp.;Longiscula sp.;2
+Discosorus sp.;Aviacypris sp.;2
+Discosorus sp.;Macrocyproides sp.;2
+Discosorus sp.;Microcheilinella sp.;2
+Discosorus sp.;Rectella sp.;2
+Discosorus sp.;Medianella sp.;2
+Discosorus sp.;Leperditella sp.;2
+Discosorus sp.;Eokloedenella sp.;2
+Polygrammoceras sp.;Aechmina sp.;2
+Polygrammoceras sp.;Baltonotella sp.;2
+Polygrammoceras sp.;Dicranella sp.;2
+Polygrammoceras sp.;Jonesites sp.;2
+Polygrammoceras sp.;Cryptophyllus sp.;2
+Polygrammoceras sp.;Eurychilina sp.;2
+Polygrammoceras sp.;Anticostiella sp.;2
+Polygrammoceras sp.;Schmidtella sp.;2
+Polygrammoceras sp.;Faurella sp.;2
+Polygrammoceras sp.;Spinigerites sp.;2
+Polygrammoceras sp.;Foramenella sp.;2
+Polygrammoceras sp.;Tetradella sp.;2
+Polygrammoceras sp.;Tvaerenella sp.;2
+Polygrammoceras sp.;Eographiodactylus sp.;2
+Polygrammoceras sp.;Steusloffina cuneata;2
+Polygrammoceras sp.;Elliptocyprites sp.;2
+Polygrammoceras sp.;Krausella sp.;2
+Polygrammoceras sp.;Longiscula sp.;2
+Polygrammoceras sp.;Aviacypris sp.;2
+Polygrammoceras sp.;Macrocyproides sp.;2
+Polygrammoceras sp.;Microcheilinella sp.;2
+Polygrammoceras sp.;Rectella sp.;2
+Polygrammoceras sp.;Medianella sp.;2
+Polygrammoceras sp.;Leperditella sp.;2
+Polygrammoceras sp.;Eokloedenella sp.;2
+Orthoceras sp.;Aechmina sp.;2
+Orthoceras sp.;Baltonotella sp.;2
+Orthoceras sp.;Dicranella sp.;2
+Orthoceras sp.;Jonesites sp.;2
+Orthoceras sp.;Cryptophyllus sp.;2
+Orthoceras sp.;Eurychilina sp.;2
+Orthoceras sp.;Anticostiella sp.;2
+Orthoceras sp.;Schmidtella sp.;2
+Orthoceras sp.;Faurella sp.;2
+Orthoceras sp.;Spinigerites sp.;2
+Orthoceras sp.;Foramenella sp.;2
+Orthoceras sp.;Tetradella sp.;2
+Orthoceras sp.;Tvaerenella sp.;2
+Orthoceras sp.;Eographiodactylus sp.;2
+Orthoceras sp.;Steusloffina cuneata;2
+Orthoceras sp.;Elliptocyprites sp.;2
+Orthoceras sp.;Krausella sp.;2
+Orthoceras sp.;Longiscula sp.;2
+Orthoceras sp.;Aviacypris sp.;2
+Orthoceras sp.;Macrocyproides sp.;2
+Orthoceras sp.;Microcheilinella sp.;2
+Orthoceras sp.;Rectella sp.;2
+Orthoceras sp.;Medianella sp.;2
+Orthoceras sp.;Leperditella sp.;2
+Orthoceras sp.;Eokloedenella sp.;2
+Orthocycloceras sp.;Aechmina sp.;2
+Orthocycloceras sp.;Baltonotella sp.;2
+Orthocycloceras sp.;Dicranella sp.;2
+Orthocycloceras sp.;Jonesites sp.;2
+Orthocycloceras sp.;Cryptophyllus sp.;2
+Orthocycloceras sp.;Eurychilina sp.;2
+Orthocycloceras sp.;Anticostiella sp.;2
+Orthocycloceras sp.;Schmidtella sp.;2
+Orthocycloceras sp.;Faurella sp.;2
+Orthocycloceras sp.;Spinigerites sp.;2
+Orthocycloceras sp.;Foramenella sp.;2
+Orthocycloceras sp.;Tetradella sp.;2
+Orthocycloceras sp.;Tvaerenella sp.;2
+Orthocycloceras sp.;Eographiodactylus sp.;2
+Orthocycloceras sp.;Steusloffina cuneata;2
+Orthocycloceras sp.;Elliptocyprites sp.;2
+Orthocycloceras sp.;Krausella sp.;2
+Orthocycloceras sp.;Longiscula sp.;2
+Orthocycloceras sp.;Aviacypris sp.;2
+Orthocycloceras sp.;Macrocyproides sp.;2
+Orthocycloceras sp.;Microcheilinella sp.;2
+Orthocycloceras sp.;Rectella sp.;2
+Orthocycloceras sp.;Medianella sp.;2
+Orthocycloceras sp.;Leperditella sp.;2
+Orthocycloceras sp.;Eokloedenella sp.;2
+Amphicyrtoceras sp.;Aechmina sp.;2
+Amphicyrtoceras sp.;Baltonotella sp.;2
+Amphicyrtoceras sp.;Dicranella sp.;2
+Amphicyrtoceras sp.;Jonesites sp.;2
+Amphicyrtoceras sp.;Cryptophyllus sp.;2
+Amphicyrtoceras sp.;Eurychilina sp.;2
+Amphicyrtoceras sp.;Anticostiella sp.;2
+Amphicyrtoceras sp.;Schmidtella sp.;2
+Amphicyrtoceras sp.;Faurella sp.;2
+Amphicyrtoceras sp.;Spinigerites sp.;2
+Amphicyrtoceras sp.;Foramenella sp.;2
+Amphicyrtoceras sp.;Tetradella sp.;2
+Amphicyrtoceras sp.;Tvaerenella sp.;2
+Amphicyrtoceras sp.;Eographiodactylus sp.;2
+Amphicyrtoceras sp.;Steusloffina cuneata;2
+Amphicyrtoceras sp.;Elliptocyprites sp.;2
+Amphicyrtoceras sp.;Krausella sp.;2
+Amphicyrtoceras sp.;Longiscula sp.;2
+Amphicyrtoceras sp.;Aviacypris sp.;2
+Amphicyrtoceras sp.;Macrocyproides sp.;2
+Amphicyrtoceras sp.;Microcheilinella sp.;2
+Amphicyrtoceras sp.;Rectella sp.;2
+Amphicyrtoceras sp.;Medianella sp.;2
+Amphicyrtoceras sp.;Leperditella sp.;2
+Amphicyrtoceras sp.;Eokloedenella sp.;2
+Actinoceras lesperancei;Isotelus sp.;2
+Actinoceras lesperancei;Toxochasmops anticostiensis;2
+Actinoceras lesperancei;Calymene sp.;2
+Actinoceras lesperancei;Ceraurinus icarus;2
+Actinoceras lesperancei;Platycoryphe sp.;2
+Actinoceras lesperancei;Aphelognathus grandis;2
+Actinoceras lesperancei;Drepanoistodus suberectus;2
+Actinoceras lesperancei;Gamachignathus ensifer;2
+Actinoceras lesperancei;Amorphognathus sp.;2
+Actinoceras lesperancei;Walliserodus curvatus;2
+Actinoceras lesperancei;Panderodus sp.;2
+Actinoceras lesperancei;Oulodus sp.;2
+Actinoceras lesperancei;Belodina sp.;2
+Actinoceras lesperancei;Ozarkodina sp.;2
+Actinoceras lesperancei;Decoriconus sp.;2
+Actinoceras lesperancei;Phragmodus sp.;2
+Actinoceras lesperancei;Pseudooneotodus beckmanni;2
+Actinoceras lesperancei;Atraktoprion sp.;2
+Actinoceras lesperancei;Hadoprion cervicornis;2
+Actinoceras lesperancei;Kalloprion sp.;2
+Actinoceras lesperancei;Mochtyella sp.;2
+Actinoceras lesperancei;Pistoprion transitans;2
+Actinoceras lesperancei;Vistulella kozlowskii;2
+Actinoceras lesperancei;Kettnerites sp.;2
+Actinoceras lesperancei;Oenonites sp.;2
+Actinoceras lesperancei;Pteropelta gladiata;2
+Actinoceras lesperancei;Ramphoprion ineptus;2
+Actinoceras lesperancei;Tetraprion pozaryskae;2
+Actinoceras lesperancei;Xanioprion sp.;2
+Actinoceras lesperancei;Lunoprionella sp.;2
+Billingsites elongatus;Aphelognathus grandis;2
+Billingsites elongatus;Drepanoistodus suberectus;2
+Billingsites elongatus;Gamachignathus ensifer;2
+Billingsites elongatus;Amorphognathus sp.;2
+Billingsites elongatus;Walliserodus curvatus;2
+Billingsites elongatus;Panderodus sp.;2
+Billingsites elongatus;Oulodus sp.;2
+Billingsites elongatus;Belodina sp.;2
+Billingsites elongatus;Ozarkodina sp.;2
+Billingsites elongatus;Decoriconus sp.;2
+Billingsites elongatus;Phragmodus sp.;2
+Billingsites elongatus;Pseudooneotodus beckmanni;2
+Billingsites elongatus;Atraktoprion sp.;2
+Billingsites elongatus;Hadoprion cervicornis;2
+Billingsites elongatus;Kalloprion sp.;2
+Billingsites elongatus;Mochtyella sp.;2
+Billingsites elongatus;Pistoprion transitans;2
+Billingsites elongatus;Vistulella kozlowskii;2
+Billingsites elongatus;Kettnerites sp.;2
+Billingsites elongatus;Oenonites sp.;2
+Billingsites elongatus;Pteropelta gladiata;2
+Billingsites elongatus;Ramphoprion ineptus;2
+Billingsites elongatus;Tetraprion pozaryskae;2
+Billingsites elongatus;Xanioprion sp.;2
+Billingsites elongatus;Lunoprionella sp.;2
+Apsidoceras magnificum;Isotelus sp.;2
+Apsidoceras magnificum;Toxochasmops anticostiensis;2
+Apsidoceras magnificum;Calymene sp.;2
+Apsidoceras magnificum;Ceraurinus icarus;2
+Apsidoceras magnificum;Platycoryphe sp.;2
+Apsidoceras magnificum;Aphelognathus grandis;2
+Apsidoceras magnificum;Drepanoistodus suberectus;2
+Apsidoceras magnificum;Gamachignathus ensifer;2
+Apsidoceras magnificum;Amorphognathus sp.;2
+Apsidoceras magnificum;Walliserodus curvatus;2
+Apsidoceras magnificum;Panderodus sp.;2
+Apsidoceras magnificum;Oulodus sp.;2
+Apsidoceras magnificum;Belodina sp.;2
+Apsidoceras magnificum;Ozarkodina sp.;2
+Apsidoceras magnificum;Decoriconus sp.;2
+Apsidoceras magnificum;Phragmodus sp.;2
+Apsidoceras magnificum;Pseudooneotodus beckmanni;2
+Discosorus sp.;Isotelus sp.;2
+Discosorus sp.;Toxochasmops anticostiensis;2
+Discosorus sp.;Calymene sp.;2
+Discosorus sp.;Ceraurinus icarus;2
+Discosorus sp.;Platycoryphe sp.;2
+Discosorus sp.;Aphelognathus grandis;2
+Discosorus sp.;Drepanoistodus suberectus;2
+Discosorus sp.;Gamachignathus ensifer;2
+Discosorus sp.;Amorphognathus sp.;2
+Discosorus sp.;Walliserodus curvatus;2
+Discosorus sp.;Panderodus sp.;2
+Discosorus sp.;Oulodus sp.;2
+Discosorus sp.;Belodina sp.;2
+Discosorus sp.;Ozarkodina sp.;2
+Discosorus sp.;Decoriconus sp.;2
+Discosorus sp.;Phragmodus sp.;2
+Discosorus sp.;Pseudooneotodus beckmanni;2
+Discosorus sp.;Atraktoprion sp.;2
+Discosorus sp.;Hadoprion cervicornis;2
+Discosorus sp.;Kalloprion sp.;2
+Discosorus sp.;Mochtyella sp.;2
+Discosorus sp.;Pistoprion transitans;2
+Discosorus sp.;Vistulella kozlowskii;2
+Discosorus sp.;Kettnerites sp.;2
+Discosorus sp.;Oenonites sp.;2
+Discosorus sp.;Pteropelta gladiata;2
+Discosorus sp.;Ramphoprion ineptus;2
+Discosorus sp.;Tetraprion pozaryskae;2
+Discosorus sp.;Xanioprion sp.;2
+Discosorus sp.;Lunoprionella sp.;2
+Polygrammoceras sp.;Isotelus sp.;2
+Polygrammoceras sp.;Toxochasmops anticostiensis;2
+Polygrammoceras sp.;Calymene sp.;2
+Polygrammoceras sp.;Ceraurinus icarus;2
+Polygrammoceras sp.;Platycoryphe sp.;2
+Polygrammoceras sp.;Aphelognathus grandis;2
+Polygrammoceras sp.;Drepanoistodus suberectus;2
+Polygrammoceras sp.;Gamachignathus ensifer;2
+Polygrammoceras sp.;Amorphognathus sp.;2
+Polygrammoceras sp.;Walliserodus curvatus;2
+Polygrammoceras sp.;Panderodus sp.;2
+Polygrammoceras sp.;Oulodus sp.;2
+Polygrammoceras sp.;Belodina sp.;2
+Polygrammoceras sp.;Ozarkodina sp.;2
+Polygrammoceras sp.;Decoriconus sp.;2
+Polygrammoceras sp.;Phragmodus sp.;2
+Polygrammoceras sp.;Pseudooneotodus beckmanni;2
+Polygrammoceras sp.;Atraktoprion sp.;2
+Polygrammoceras sp.;Hadoprion cervicornis;2
+Polygrammoceras sp.;Kalloprion sp.;2
+Polygrammoceras sp.;Mochtyella sp.;2
+Polygrammoceras sp.;Pistoprion transitans;2
+Polygrammoceras sp.;Vistulella kozlowskii;2
+Polygrammoceras sp.;Kettnerites sp.;2
+Polygrammoceras sp.;Oenonites sp.;2
+Polygrammoceras sp.;Pteropelta gladiata;2
+Polygrammoceras sp.;Ramphoprion ineptus;2
+Polygrammoceras sp.;Tetraprion pozaryskae;2
+Polygrammoceras sp.;Xanioprion sp.;2
+Polygrammoceras sp.;Lunoprionella sp.;2
+Orthoceras sp.;Isotelus sp.;2
+Orthoceras sp.;Toxochasmops anticostiensis;2
+Orthoceras sp.;Calymene sp.;2
+Orthoceras sp.;Ceraurinus icarus;2
+Orthoceras sp.;Platycoryphe sp.;2
+Orthoceras sp.;Aphelognathus grandis;2
+Orthoceras sp.;Drepanoistodus suberectus;2
+Orthoceras sp.;Gamachignathus ensifer;2
+Orthoceras sp.;Amorphognathus sp.;2
+Orthoceras sp.;Walliserodus curvatus;2
+Orthoceras sp.;Panderodus sp.;2
+Orthoceras sp.;Oulodus sp.;2
+Orthoceras sp.;Belodina sp.;2
+Orthoceras sp.;Ozarkodina sp.;2
+Orthoceras sp.;Decoriconus sp.;2
+Orthoceras sp.;Phragmodus sp.;2
+Orthoceras sp.;Pseudooneotodus beckmanni;2
+Orthoceras sp.;Atraktoprion sp.;2
+Orthoceras sp.;Hadoprion cervicornis;2
+Orthoceras sp.;Kalloprion sp.;2
+Orthoceras sp.;Mochtyella sp.;2
+Orthoceras sp.;Pistoprion transitans;2
+Orthoceras sp.;Vistulella kozlowskii;2
+Orthoceras sp.;Kettnerites sp.;2
+Orthoceras sp.;Oenonites sp.;2
+Orthoceras sp.;Pteropelta gladiata;2
+Orthoceras sp.;Ramphoprion ineptus;2
+Orthoceras sp.;Tetraprion pozaryskae;2
+Orthoceras sp.;Xanioprion sp.;2
+Orthoceras sp.;Lunoprionella sp.;2
+Orthocycloceras sp.;Isotelus sp.;2
+Orthocycloceras sp.;Toxochasmops anticostiensis;2
+Orthocycloceras sp.;Calymene sp.;2
+Orthocycloceras sp.;Ceraurinus icarus;2
+Orthocycloceras sp.;Platycoryphe sp.;2
+Orthocycloceras sp.;Aphelognathus grandis;2
+Orthocycloceras sp.;Drepanoistodus suberectus;2
+Orthocycloceras sp.;Gamachignathus ensifer;2
+Orthocycloceras sp.;Amorphognathus sp.;2
+Orthocycloceras sp.;Walliserodus curvatus;2
+Orthocycloceras sp.;Panderodus sp.;2
+Orthocycloceras sp.;Oulodus sp.;2
+Orthocycloceras sp.;Belodina sp.;2
+Orthocycloceras sp.;Ozarkodina sp.;2
+Orthocycloceras sp.;Decoriconus sp.;2
+Orthocycloceras sp.;Phragmodus sp.;2
+Orthocycloceras sp.;Pseudooneotodus beckmanni;2
+Orthocycloceras sp.;Atraktoprion sp.;2
+Orthocycloceras sp.;Hadoprion cervicornis;2
+Orthocycloceras sp.;Kalloprion sp.;2
+Orthocycloceras sp.;Mochtyella sp.;2
+Orthocycloceras sp.;Pistoprion transitans;2
+Orthocycloceras sp.;Vistulella kozlowskii;2
+Orthocycloceras sp.;Kettnerites sp.;2
+Orthocycloceras sp.;Oenonites sp.;2
+Orthocycloceras sp.;Pteropelta gladiata;2
+Orthocycloceras sp.;Ramphoprion ineptus;2
+Orthocycloceras sp.;Tetraprion pozaryskae;2
+Orthocycloceras sp.;Xanioprion sp.;2
+Orthocycloceras sp.;Lunoprionella sp.;2
+Amphicyrtoceras sp.;Isotelus sp.;2
+Amphicyrtoceras sp.;Toxochasmops anticostiensis;2
+Amphicyrtoceras sp.;Calymene sp.;2
+Amphicyrtoceras sp.;Ceraurinus icarus;2
+Amphicyrtoceras sp.;Platycoryphe sp.;2
+Amphicyrtoceras sp.;Aphelognathus grandis;2
+Amphicyrtoceras sp.;Drepanoistodus suberectus;2
+Amphicyrtoceras sp.;Gamachignathus ensifer;2
+Amphicyrtoceras sp.;Amorphognathus sp.;2
+Amphicyrtoceras sp.;Walliserodus curvatus;2
+Amphicyrtoceras sp.;Panderodus sp.;2
+Amphicyrtoceras sp.;Oulodus sp.;2
+Amphicyrtoceras sp.;Belodina sp.;2
+Amphicyrtoceras sp.;Ozarkodina sp.;2
+Amphicyrtoceras sp.;Decoriconus sp.;2
+Amphicyrtoceras sp.;Phragmodus sp.;2
+Amphicyrtoceras sp.;Pseudooneotodus beckmanni;2
+Amphicyrtoceras sp.;Atraktoprion sp.;2
+Amphicyrtoceras sp.;Hadoprion cervicornis;2
+Amphicyrtoceras sp.;Kalloprion sp.;2
+Amphicyrtoceras sp.;Mochtyella sp.;2
+Amphicyrtoceras sp.;Pistoprion transitans;2
+Amphicyrtoceras sp.;Vistulella kozlowskii;2
+Amphicyrtoceras sp.;Kettnerites sp.;2
+Amphicyrtoceras sp.;Oenonites sp.;2
+Amphicyrtoceras sp.;Pteropelta gladiata;2
+Amphicyrtoceras sp.;Ramphoprion ineptus;2
+Amphicyrtoceras sp.;Tetraprion pozaryskae;2
+Amphicyrtoceras sp.;Xanioprion sp.;2
+Amphicyrtoceras sp.;Lunoprionella sp.;2
+Actinoceras lesperancei;Cuneamya anticostiana;1
+Actinoceras lesperancei;Vanuxemia sp.;1
+Actinoceras lesperancei;Byssonychia anticostiana;1
+Actinoceras lesperancei;Cleionychia superba;1
+Actinoceras lesperancei;Pterinea sp.;1
+Actinoceras lesperancei;Rhytimya sp.;1
+Actinoceras lesperancei;Ctenodonta sp.;1
+Discosorus sp.;zooplankton;1
+Actinoceras lesperancei;Alaskadiscus giganteus;1
+Actinoceras lesperancei;Brachytomaria papillosa;1
+Actinoceras lesperancei;Bucania ellisensis;1
+Actinoceras lesperancei;Cyclonema sp.;1
+Actinoceras lesperancei;Cyrtospira notata;1
+Actinoceras lesperancei;Holopea sp.;1
+Actinoceras lesperancei;Hormotoma sp.;1
+Actinoceras lesperancei;Loxonema rugosum;1
+Actinoceras lesperancei;Lytospira nitida;1
+Actinoceras lesperancei;Phragmolites sp.;1
+Actinoceras lesperancei;Salpingostoma sp.;1
+Actinoceras lesperancei;Sinuites bilobatus;1
+Actinoceras lesperancei;Subulites sp.;1
+Actinoceras lesperancei;Tetranota obsoleta;1
+Actinoceras lesperancei;Cornulites sp.;1
+Apsidoceras magnificum;Alaskadiscus giganteus;1
+Apsidoceras magnificum;Brachytomaria papillosa;1
+Apsidoceras magnificum;Bucania ellisensis;1
+Apsidoceras magnificum;Cyclonema sp.;1
+Apsidoceras magnificum;Cyrtospira notata;1
+Apsidoceras magnificum;Holopea sp.;1
+Apsidoceras magnificum;Hormotoma sp.;1
+Apsidoceras magnificum;Loxonema rugosum;1
+Apsidoceras magnificum;Lytospira nitida;1
+Apsidoceras magnificum;Phragmolites sp.;1
+Apsidoceras magnificum;Salpingostoma sp.;1
+Apsidoceras magnificum;Sinuites bilobatus;1
+Apsidoceras magnificum;Subulites sp.;1
+Apsidoceras magnificum;Tetranota obsoleta;1
+Apsidoceras magnificum;Cornulites sp.;1
+Actinoceras lesperancei;Anisocrinus prinstaensis;1
+Actinoceras lesperancei;Astakocrinus teren;1
+Actinoceras lesperancei;Calceocrinus gamachicus;1
+Actinoceras lesperancei;Charactocrinus billingsi;1
+Actinoceras lesperancei;Dendrocrinus sp.;1
+Actinoceras lesperancei;Euspirocrinus gagnoni;1
+Actinoceras lesperancei;Protaxocrinus sp.;1
+Actinoceras lesperancei;Xenocrinus rubus;1
+Actinoceras lesperancei;Acidolites sp.;1
+Actinoceras lesperancei;Aulopora sp.;1
+Actinoceras lesperancei;Calapoecia anticostiensis;1
+Actinoceras lesperancei;Cyathophyllum sp.;1
+Actinoceras lesperancei;Favosites sp.;1
+Actinoceras lesperancei;Halysites sp.;1
+Actinoceras lesperancei;Heliolites sp.;1
+Actinoceras lesperancei;Palaeofavosites sp.;1
+Actinoceras lesperancei;Palaeophyllum sp.;1
+Actinoceras lesperancei;Propora conferta;1
+Actinoceras lesperancei;Billingsites elongatus;1
+Actinoceras lesperancei;Discosorus sp.;1
+Apsidoceras magnificum;Billingsites elongatus;1
+Apsidoceras magnificum;Discosorus sp.;1
+Apsidoceras magnificum;Cornulites sp.;1

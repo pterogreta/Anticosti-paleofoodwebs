@@ -1,28 +1,3 @@
-# set temp wd - may need to update file path
-cd("/Users/greta/Downloads/paleo-foodwebs-greta_data/")
-
-# Load packages
-using DataFrames
-using CSV
-using Distributions
-using EcologicalNetworks
-using LinearAlgebra
-using ProgressMeter
-using JLD2
-using GroupSlices
-using Plots
-using StatsPlots
-using Random
- 
-
-# Load functions
-include(joinpath(@__DIR__, "functions", "food_chains.jl"))
-include(joinpath(@__DIR__, "functions", "MaxSim.jl"))
-include(joinpath(@__DIR__, "functions", "relative_degree.jl"))
-include(joinpath(@__DIR__, "functions", "clustering_coefficient.jl"))
-
-
-###############################################################################################################
 
 # read raw datasets with incertitude
 anticosti_df = DataFrame(CSV.File(joinpath("data", "raw", "Anticosti-permutation-analysis.csv")))
