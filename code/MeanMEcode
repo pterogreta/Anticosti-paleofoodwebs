@@ -1,0 +1,239 @@
+setwd(file.path(dirname(getwd()), "results"))
+
+##CREATION OF MODEL ERROR +- 1 INTERVAL (AS IN DUNNE 2008)
+
+#Libraries
+library (ggplot2)
+library(dplyr)
+library(tidyr)
+
+#Import data
+measures_errors <- read.csv("SILmeasures_errors.csv", header = TRUE)
+measures_errors
+
+#Mean model errors
+mean_ME <- measures_errors %>%
+  group_by (network)%>%
+  mutate (mean_me_top = mean(Top), 
+           mean_me_bas = mean(Bas), 
+           mean_me_int = mean(Int), 
+           mean_me_can = mean(Can), 
+           mean_me_herb = mean(Herb), 
+           mean_me_omn = mean(Omn), 
+           mean_me_loop = mean(Loop),
+           mean_me_chlen = mean(ChLen),  
+           mean_me_chsd = mean(ChSD), 
+           mean_me_chnum = mean(ChNum),
+           mean_me_tl = mean(TL),
+           mean_me_mxsim = mean(MxSim),
+           mean_me_vulsd = mean(VulSD),
+           mean_me_gensd = mean(GenSD),
+           mean_me_linksd = mean(LinkSD),
+           mean_me_path = mean(Path),
+           mean_me_clust = mean(Clust))%>%
+  select(-Top, -Bas, -Int, -Can, -Herb, -Omn, -Loop, -ChLen, -ChSD, -ChNum, -TL, -MxSim, -VulSD, -GenSD, -LinkSD, -Path, -Clust)%>%
+  summarize (mean_top = mean(mean_me_top),
+             mean_bas = mean(mean_me_bas),
+             mean_int = mean(mean_me_int),
+             mean_can = mean(mean_me_can),
+             mean_herb = mean(mean_me_herb),
+             mean_omn = mean(mean_me_omn),
+             mean_loop = mean(mean_me_loop),
+             mean_chlen = mean(mean_me_chlen),
+             mean_chsd = mean(mean_me_chsd),
+             mean_chnum = mean(mean_me_chnum),
+             mean_tl = mean(mean_me_tl),
+             mean_mxsim = mean(mean_me_mxsim),
+             mean_vulsd = mean(mean_me_vulsd),
+             mean_gensd = mean(mean_me_gensd),
+             mean_linksd = mean(mean_me_linksd),
+             mean_path = mean(mean_me_path),
+             mean_clust = mean(mean_me_clust))
+mean_ME
+
+model_errors <- mean_ME %>%
+  select(network, 
+         mean_top, 
+         mean_bas, 
+         mean_int, 
+         mean_can, 
+         mean_herb, 
+         mean_omn, 
+         mean_loop, 
+         mean_chlen, 
+         mean_chsd, 
+         mean_chnum, 
+         mean_tl, 
+         mean_mxsim, 
+         mean_vulsd, 
+         mean_gensd, 
+         mean_linksd, 
+         mean_path, 
+         mean_clust) %>%
+  pivot_longer(cols = starts_with("mean_"),
+               names_to = "properties", 
+               names_prefix = "mean_",
+               values_to = "valeur") 
+
+model_errors
+
+#Calculate confidence interval for Anticosti
+#Mean
+anticosti.mean <- mean_ME[1,]
+anticosti.mean
+
+anticosti.mean.troph <- mean_ME[2,]
+anticosti.mean.troph
+
+#standard error
+se_ME <- measures_errors %>%
+  group_by (network)%>%
+  mutate (sd_me_top = sd(Top)/10, # divided by ten, because divide sd by sqrt of sample size. Here, sample size is 100.
+          sd_me_bas = sd(Bas)/10, 
+          sd_me_int = sd(Int)/10, 
+          sd_me_can = sd(Can)/10, 
+          sd_me_herb = sd(Herb)/10, 
+          sd_me_omn = sd(Omn)/10, 
+          sd_me_loop = sd(Loop)/10,
+          sd_me_chlen = sd(ChLen)/10, 
+          sd_me_chsd = sd(ChSD)/10, 
+          sd_me_chnum = sd(ChNum)/10,
+          sd_me_tl = sd(TL)/10,
+          sd_me_mxsim = sd(MxSim)/10,
+          sd_me_vulsd = sd(VulSD)/10,
+          sd_me_gensd = sd(GenSD)/10,
+          sd_me_linksd = sd(LinkSD)/10,
+          sd_me_path = sd(Path)/10,
+          sd_me_clust = sd(Clust)/10)%>%
+  select(-Top, -Bas, -Int, -Can, -Herb, -Omn, -Loop, -ChLen, -ChSD, -ChNum, -TL, -MxSim, -VulSD, -GenSD, -LinkSD, -Path, -Clust)%>%
+  summarize (sd_top = mean(sd_me_top),
+             sd_bas = mean(sd_me_bas),
+             sd_int = mean(sd_me_int),
+             sd_can = mean(sd_me_can),
+             sd_herb = mean(sd_me_herb),
+             sd_omn = mean(sd_me_omn),
+             sd_loop = mean(sd_me_loop),
+             sd_chlen = mean(sd_me_chlen),
+             sd_chsd = mean(sd_me_chsd),
+             sd_chnum = mean(sd_me_chnum),
+             sd_tl = mean(sd_me_tl),
+             sd_mxsim = mean(sd_me_mxsim),
+             sd_vulsd = mean(sd_me_vulsd),
+             sd_gensd = mean(sd_me_gensd),
+             sd_linksd = mean(sd_me_linksd),
+             sd_path = mean(sd_me_path),
+             sd_clust = mean(sd_me_clust))
+se_ME
+
+#t-score
+
+alpha = 0.025
+degrees.freedom = 7
+t.score = qt(p=alpha/2, df=degrees.freedom, lower.tail = F)
+
+#margin of error and confidence interval
+margin.error <- se_ME %>%
+  mutate(sd_top = sd_top*t.score,
+         sd_bas = sd_bas*t.score,
+         sd_int = sd_int*t.score,
+         sd_can = sd_can*t.score,
+         sd_herb = sd_herb*t.score,
+         sd_omn = sd_omn*t.score,
+         sd_loop = sd_loop*t.score,
+         sd_chlen = sd_chlen*t.score,
+         sd_chsd = sd_chsd*t.score,
+         sd_chnum = sd_chnum*t.score,
+         sd_tl = sd_tl*t.score,
+         sd_mxsim = sd_mxsim*t.score,
+         sd_vulsd = sd_vulsd*t.score,
+         sd_gensd = sd_gensd*t.score,
+         sd_linksd = sd_linksd*t.score,
+         sd_path = sd_path*t.score,
+         sd_clust = sd_clust*t.score)
+margin.error
+
+lower.bound <- mean_ME %>%
+  mutate(min_top = mean_top - margin.error$sd_top,
+         min_bas = mean_bas - margin.error$sd_bas,
+         min_int = mean_int - margin.error$sd_int,
+         min_can = mean_can - margin.error$sd_can,
+         min_herb = mean_herb - margin.error$sd_herb,
+         min_omn = mean_omn - margin.error$sd_omn,
+         min_loop = mean_loop - margin.error$sd_loop,
+         min_chlen = mean_chlen - margin.error$sd_chlen,
+         min_chsd = mean_chsd - margin.error$sd_chsd,
+         min_chnum = mean_chnum - margin.error$sd_chnum,
+         min_tl = mean_tl - margin.error$sd_tl,
+         min_mxsim = mean_mxsim - margin.error$sd_mxsim,
+         min_vulsd = mean_vulsd - margin.error$sd_vulsd,
+         min_gensd = mean_gensd - margin.error$sd_gensd,
+         min_linksd = mean_linksd - margin.error$sd_linksd,
+         min_path = mean_path - margin.error$sd_path,
+         min_clust = mean_clust - margin.error$sd_clust) %>%
+select(-mean_top, -mean_bas, -mean_int, -mean_can, -mean_herb, -mean_omn, -mean_loop, -mean_chlen, -mean_chsd, -mean_chnum, -mean_tl, -mean_mxsim, -mean_vulsd, -mean_gensd, -mean_linksd, -mean_path, -mean_clust)
+
+lower.bound
+
+upper.bound <- mean_ME %>%
+  mutate(max_top = mean_top + margin.error$sd_top,
+         max_bas = mean_bas + margin.error$sd_bas,
+         max_int = mean_int + margin.error$sd_int,
+         max_can = mean_can + margin.error$sd_can,
+         max_herb = mean_herb + margin.error$sd_herb,
+         max_omn = mean_omn + margin.error$sd_omn,
+         max_loop = mean_loop + margin.error$sd_loop,
+         max_chlen = mean_chlen + margin.error$sd_chlen,
+         max_chsd = mean_chsd + margin.error$sd_chsd,
+         max_chnum = mean_chnum + margin.error$sd_chnum,
+         max_tl = mean_tl + margin.error$sd_tl,
+         max_mxsim = mean_mxsim + margin.error$sd_mxsim,
+         max_vulsd = mean_vulsd + margin.error$sd_vulsd,
+         max_gensd = mean_gensd + margin.error$sd_gensd,
+         max_linksd = mean_linksd + margin.error$sd_linksd,
+         max_path = mean_path + margin.error$sd_path,
+         max_clust = mean_clust + margin.error$sd_clust) %>%
+  select(-mean_top, -mean_bas, -mean_int, -mean_can, -mean_herb, -mean_omn, -mean_loop, -mean_chlen, -mean_chsd, -mean_chnum, -mean_tl, -mean_mxsim, -mean_vulsd, -mean_gensd, -mean_linksd, -mean_path, -mean_clust)
+
+upper.bound 
+
+lowerbound <- lower.bound %>%
+  pivot_longer(cols = starts_with("min_"),
+               names_to = "properties", 
+               names_prefix = "min_",
+               values_to = "min") %>%
+select(min)
+lowerbound
+
+upperbound <- upper.bound %>%
+   pivot_longer(cols = starts_with("max_"),
+               names_to = "properties", 
+               names_prefix = "max_",
+               values_to = "max") %>%
+  select(max)
+upperbound
+
+model_errors_full <- cbind(model_errors, lowerbound, upperbound)
+model_errors_full
+
+###Creation of graph
+
+graph_ME <- ggplot (data = model_errors_full) +
+  geom_point(aes(x = network, y = valeur)) +
+  geom_hline(yintercept = 1, linetype = 2) +
+  geom_hline(yintercept = -1, linetype = 2) +
+  geom_hline(aes(yintercept = 0)) +
+  facet_wrap(properties ~ ., scales = "free_x") +
+  theme(panel.spacing = unit(1, "lines")) +
+  scale_x_discrete(limits = c("F", "F_tr", "C", "C_tr", "B", "B_tr", "Ci_tr", "cici")) +
+  scale_y_continuous(limits = c(-2.5, 2.5)) +
+geom_point(data = model_errors_full[model_errors$valeur > 1,], aes(network, valeur),
+           pch = 21, fill = NA, size = 4, colour = "red", stroke = 1) +
+  geom_linerange(data = model_errors_full, aes(network, valeur, ymin = min, ymax = max), )
+
+graph_ME
+
+model_errors_full
+                 
+write.csv(model_errors,
+          here("results", "O-Smodel_errors_mean_valuesRcode.csv"),
+          row.names = FALSE)
